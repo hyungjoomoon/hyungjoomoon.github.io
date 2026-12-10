@@ -1,10 +1,10 @@
-- name: Future member
-  role: Graduate researcher
-  degree: M.S. / PhD student
-  research_interest: To be added.
+- name: Graduate students
+  role: Open position
+  degree: M.S. and Ph.D. programs
+  research_interest: Prospective M.S. and Ph.D. students interested in wireless communications and machine learning are welcome to get in touch.
   placeholder: true
-- name: Future member
-  role: Undergraduate researcher
-  degree: Undergraduate student
-  research_interest: To be added.
+- name: Undergraduate researchers
+  role: Open position
+  degree: Undergraduate research
+  research_interest: Undergraduates who want hands-on research experience in wireless or AI are welcome to get in touch.
   placeholder: true

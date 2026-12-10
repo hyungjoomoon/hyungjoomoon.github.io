@@ -5,31 +5,47 @@ permalink: /professor/
 description: Hyung-Joo Moon, Assistant Professor at DGIST EECS and principal investigator of the Wireless AI Systems Lab.
 ---
 {% assign professor = site.data.professor %}
-<section class="page-intro container">
-  <p class="eyebrow">WAISL · DGIST EECS</p>
-  <h1>Professor</h1>
-</section>
 <section class="professor-profile container" aria-labelledby="professor-name">
-  <img class="professor-portrait" src="{{ site.pi_portrait | relative_url }}" width="827" height="1063" alt="{{ professor.name | escape }}">
+  <img class="professor-portrait" src="{{ site.pi_portrait | relative_url }}" width="827" height="1063" alt="Portrait of {{ professor.name | escape }}">
   <div class="professor-copy">
     <p class="eyebrow">{{ professor.role | upcase }}</p>
-    <h2 id="professor-name">{{ professor.name | escape }}</h2>
+    <h1 id="professor-name">{{ professor.name | escape }}</h1>
     <p class="professor-affiliation">{{ professor.position }} · {{ professor.affiliation }}</p>
-    {% capture advisor_link %}<a class="professor-name-link" href="https://cbchae.org">Prof. Chan-Byoung Chae</a>{% endcapture %}
+    {% capture advisor_link %}<a class="professor-name-link" href="https://cbchae.org" target="_blank" rel="noopener noreferrer">Prof. Chan-Byoung Chae</a>{% endcapture %}
     <p class="professor-biography">{{ professor.biography | escape | replace: 'Prof. Chan-Byoung Chae', advisor_link }}</p>
+    {% if professor.interests %}<div class="research-tags professor-interests">{% for interest in professor.interests %}<span>{{ interest }}</span>{% endfor %}</div>{% endif %}
     <div class="professor-links">
       <a href="mailto:{{ site.email }}">{{ site.email }} <span aria-hidden="true">↗</span></a>
       <a href="{{ site.scholar }}" target="_blank" rel="noopener noreferrer">Google Scholar <span aria-hidden="true">↗</span></a>
+      {% if site.linkedin %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>{% endif %}
+      <a href="{{ '/publications/' | relative_url }}">Publications <span aria-hidden="true">→</span></a>
     </div>
-    <section class="professor-background" aria-label="Career and education">
-      <dl class="professor-records">
-        {% for record in professor.background %}
-        <div class="professor-record">
-          <dt class="mono">{{ record.period }}</dt>
-          <dd><p class="professor-record-title">{{ record.title }} · {{ record.institution }}</p></dd>
-        </div>
-        {% endfor %}
-      </dl>
-    </section>
   </div>
 </section>
+<section class="professor-details container">
+  <div class="professor-background">
+    <h2 class="eyebrow">CAREER AND EDUCATION</h2>
+    <dl class="professor-records">
+      {% for record in professor.background %}
+      <div class="professor-record">
+        <dt class="mono">{{ record.period }}</dt>
+        <dd><p class="professor-record-title">{{ record.title }}</p><p class="professor-record-note">{{ record.institution }}</p></dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+  {% if professor.honors %}
+  <div class="professor-background">
+    <h2 class="eyebrow">HONORS</h2>
+    <dl class="professor-records">
+      {% for record in professor.honors %}
+      <div class="professor-record">
+        <dt class="mono">{{ record.period }}</dt>
+        <dd><p class="professor-record-title">{{ record.title }}</p>{% if record.note %}<p class="professor-record-note">{{ record.note }}</p>{% endif %}</dd>
+      </div>
+      {% endfor %}
+    </dl>
+  </div>
+  {% endif %}
+</section>
+{% include join-banner.html %}

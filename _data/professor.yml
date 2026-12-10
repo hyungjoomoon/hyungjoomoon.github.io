@@ -2,20 +2,30 @@ name: Hyung-Joo Moon
 position: Assistant Professor
 affiliation: DGIST EECS
 role: Principal investigator
-biography: I lead the Wireless AI Systems Lab at DGIST. I received my PhD from Yonsei University in 2026 under the supervision of Prof. Chan-Byoung Chae. My research combines wireless communications, machine learning, and real-world prototyping, with a focus on AI-native wireless systems, latent communications for edge intelligence, and wireless sensing and digital twins.
+biography: I am an assistant professor at DGIST EECS, where I lead the Wireless AI Systems Lab (WAISL). I received my Ph.D. from Yonsei University in 2026, advised by Prof. Chan-Byoung Chae, and was a visiting researcher at UC San Diego from 2024 to 2025. My research brings together wireless communications, machine learning, and real-world prototyping, with a focus on AI for wireless networks, wireless foundation models, and communication between agents.
+interests:
+  - AI for wireless networks
+  - Wireless foundation models
+  - Communication between agents
 background:
   - period: "2026–"
     title: Assistant Professor
     institution: DGIST EECS
   - period: "2026"
-    title: Postdoc
+    title: Postdoctoral Researcher
     institution: Yonsei University
   - period: "2026"
-    title: PhD
+    title: Ph.D.
     institution: Yonsei University
   - period: "2024–2025"
     title: Visiting Researcher
-    institution: UC San Diego (UCSD)
+    institution: UC San Diego
   - period: "2019"
-    title: BS
+    title: B.S.
     institution: Yonsei University
+honors:
+  - period: "2025"
+    title: First place, IEEE ComSoc Four-Minute Competition
+    note: Ranked first of 55.
+  - period: "2024"
+    title: Bronze Prize, Samsung Humantech Paper Award

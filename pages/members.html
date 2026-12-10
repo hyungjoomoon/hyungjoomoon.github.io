@@ -2,18 +2,29 @@
 title: Members
 section: members
 permalink: /members/
+description: Members of the Wireless AI Systems Lab at DGIST, led by Prof. Hyung-Joo Moon.
 ---
+{% assign professor = site.data.professor %}
 <section class="page-intro container">
-  <p class="eyebrow">WAISL · DGIST EECS</p>
+  <p class="eyebrow">PEOPLE</p>
   <h1>Members</h1>
-  <p>Graduate students and undergraduate researchers at WAISL.</p>
+  <p>WAISL is a new lab at DGIST EECS. Student members will be introduced here as they join.</p>
 </section>
-<section class="container people-section" aria-label="Student members">
+<section class="container people-section" aria-label="Lab members">
   <div class="member-list">
+    <article class="member-card">
+      <img class="member-photo" src="{{ site.pi_portrait | relative_url }}" width="827" height="1063" alt="Portrait of {{ professor.name | escape }}">
+      <div class="member-info">
+        <p class="eyebrow">{{ professor.role | upcase }}</p>
+        <h2><a href="{{ '/professor/' | relative_url }}">{{ professor.name | escape }}</a></h2>
+        <p class="member-degree">{{ professor.position }} · {{ professor.affiliation }}</p>
+        <p class="member-interest"><a class="member-link" href="{{ '/professor/' | relative_url }}">Profile <span aria-hidden="true">→</span></a></p>
+      </div>
+    </article>
     {% for member in site.data.people %}
     <article class="member-card{% if member.placeholder %} member-placeholder{% endif %}">
       {% if member.portrait %}
-      <img class="member-photo" src="{{ member.portrait | relative_url }}" width="827" height="1063" alt="{{ member.name | escape }}">
+      <img class="member-photo" src="{{ member.portrait | relative_url }}" width="827" height="1063" alt="Portrait of {{ member.name | escape }}">
       {% else %}
       <div class="member-photo member-photo-placeholder" aria-hidden="true"><span>+</span></div>
       {% endif %}
@@ -21,10 +32,11 @@ permalink: /members/
         <p class="eyebrow">{{ member.role | upcase }}</p>
         <h2>{{ member.name | escape }}</h2>
         <p class="member-degree">{{ member.position | default: member.degree | escape }}</p>
-        {% if member.research_interest %}<p class="member-interest"><span>Research interest:</span> {{ member.research_interest | escape }}</p>{% endif %}
+        {% if member.placeholder %}
+        <p class="member-interest">{{ member.research_interest | escape }} <a class="member-link" href="{{ '/join/' | relative_url }}">How to join <span aria-hidden="true">→</span></a></p>
+        {% elsif member.research_interest %}<p class="member-interest"><span>Research interests:</span> {{ member.research_interest | escape }}</p>{% endif %}
       </div>
     </article>
     {% endfor %}
   </div>
 </section>
-{% include join-banner.html %}

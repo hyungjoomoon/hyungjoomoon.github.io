@@ -1,10 +1,10 @@
 {% if include.pub.type == 'progress' %}{% assign publication_year = site.time | date: '%Y' %}{% else %}{% assign publication_year = include.pub.year %}{% endif %}
 <article class="publication-row" data-publication data-type="{{ include.pub.type }}" data-preprint="{{ include.pub.preprint | default: false }}" data-year="{{ publication_year }}">
-  <div class="publication-meta"><span class="mono" data-publication-year>{{ publication_year }}</span><span class="pub-kind {% if include.pub.type == 'progress' %}pub-pending{% endif %}">{% if include.pub.type == 'progress' %}{{ include.pub.status }}{% elsif include.pub.type == 'conference' %}Conference{% else %}Journal{% endif %}</span></div>
+  <div class="publication-meta"><span class="mono" data-publication-year>{{ publication_year }}</span><span class="pub-kind {% if include.pub.type == 'progress' %}pub-pending{% endif %}">{% if include.pub.type == 'progress' or include.pub.status == 'Accepted' %}{{ include.pub.status }}{% elsif include.pub.type == 'conference' %}Conference{% else %}Journal{% endif %}</span></div>
   <div class="publication-content">
     <h3>{% if include.pub.paper_url %}<a href="{{ include.pub.paper_url | escape }}" target="_blank" rel="noopener noreferrer">{{ include.pub.title | escape }}</a>{% else %}{{ include.pub.title | escape }}{% endif %}</h3>
     {% if include.pub.authors %}<p class="publication-authors">{{ include.pub.authors | escape | replace: 'H.-J. Moon', '<strong>H.-J. Moon</strong>' }}</p>{% endif %}
-    {% if include.pub.citation %}<p class="publication-venue">{{ include.pub.citation | escape }}</p>{% endif %}
+    {% if include.pub.type == 'progress' %}{% if include.pub.preprint %}<p class="publication-venue">Preprint available on arXiv</p>{% endif %}{% elsif include.pub.citation %}<p class="publication-venue">{{ include.pub.citation | escape }}</p>{% endif %}
   </div>
   {% if include.pub.paper_url %}<a class="publication-arrow" href="{{ include.pub.paper_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="Read {{ include.pub.title | escape }} (opens in a new tab)"><span aria-hidden="true">↗</span></a>{% endif %}
 </article>

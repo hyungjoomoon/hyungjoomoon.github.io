@@ -1,36 +1,27 @@
 - id: wireless-ai
   number: "01"
-  title: AI-native wireless
+  title: AI for wireless networks
   subtitle: Learning-based radio control and network operation.
-  description: Site-specific AI for channel estimation, beam management, and cross-layer control in wireless networks.
-  detail: We investigate how machine learning can improve the operation of wireless infrastructure. Our work covers online channel synthesis, learning-based beam management, distributed MIMO, and cross-layer intelligence for AI-RAN architectures. The focus is on estimating channels and controlling radio resources under practical system constraints.
+  description: Learning-based methods can adapt channel estimation, beam management, and resource allocation to each site. We study how to make them work under practical system constraints.
+  detail: We study how machine learning can improve the way wireless infrastructure operates. Our work covers online channel synthesis, learning-based beam management, distributed MIMO, and cross-layer intelligence for AI-RAN architectures. The common goal is to estimate channels and control radio resources accurately within the constraints of practical systems.
   tags: [AI-RAN, Massive MIMO, Beam management]
   visual: array
   publications: [202601jsac, manuscript-2]
-- id: latent-communications
+- id: foundation-models
   number: "02"
-  title: Latent communications for edge intelligence
-  subtitle: Learned signaling for low-latency agent communication.
-  description: Deep-learning-driven signaling for time-critical communication involving mobile or resource-constrained agents.
-  detail: We study deep-learning-driven signaling for exchanging latent representations in settings including agent-to-agent and base-station-to-agent communication. The focus is on low-latency exchange over noisy, time-varying channels, involving participants that may be mobile or have limited computing or communication resources. This direction emphasizes learned representations, transmitters, and receivers, complementing the radio and network control problems studied in AI-native wireless.
-  tags: [Learned signaling, Edge intelligence, Low-latency communication]
-  visual: latent
-  publications: [manuscript-6]
-- id: digital-twins
-  number: "03"
-  title: Wireless sensing and digital twins
-  subtitle: Wireless sensing, RF environment representation, and calibration.
-  description: Wireless sensing and RF environment representations, with calibrated digital models for learning and evaluating wireless systems.
-  detail: Our research investigates wireless sensing, RF environment representations, and phase-coherent digital twin calibration. We combine channel modeling, foundation models, theoretical analysis, and prototype validation to connect simulation with physical wireless systems. These representations also support site-specific learning and evaluation of wireless algorithms.
-  tags: [Wireless Foundation Model, Channel modeling, Prototypes]
+  title: Wireless foundation models
+  subtitle: RF environment representation, sensing, and digital twins.
+  description: Radio signals carry information about the environment they pass through. We study foundation models that learn representations of the RF environment from channel data.
+  detail: We study foundation models that learn representations of the RF environment from wireless channel data. Such representations can support wireless sensing as well as site-specific learning and evaluation of wireless algorithms. To connect these models with physical systems, we also work on channel modeling, phase-coherent digital twin calibration, and prototype validation.
+  tags: [RF environment representation, Wireless sensing, Digital twins]
   visual: twin
   publications: [manuscript-1, manuscript-3]
-- id: connected-skies
-  number: "04"
-  title: Non-terrestrial networks
-  subtitle: Satellite, UAV, and high-altitude platform communications.
-  description: Resource allocation, wide-area sensing, and optical wireless links across ground, air, and space.
-  detail: Our broader research includes resource allocation and wireless links in terrestrial and non-terrestrial networks. Previous and ongoing work spans satellite-assisted urban air mobility, massive field-data mapping with HAPS, and pointing and trajectory optimization for free-space optical communications.
-  tags: [Satellite & UAV, HAPS, Optical wireless]
-  visual: orbit
-  publications: [2025eatwc, 202501jsac, 2025twc]
+- id: agent-communication
+  number: "03"
+  title: Communication between agents
+  subtitle: Learned signaling for low-latency communication between agents.
+  description: AI agents may need ways to communicate that differ from those designed for people. We study signaling methods that agents can learn and optimize themselves.
+  detail: We design learned signaling that lets agents exchange latent representations, both agent to agent and between base stations and agents. The emphasis is on low-latency exchange over noisy, time-varying channels, where participants may be mobile or limited in computing and communication resources. While the first area addresses radio and network control, this area focuses on the learned representations, transmitters, and receivers themselves.
+  tags: [Latent communication, Learned signaling, Edge intelligence]
+  visual: latent
+  publications: [manuscript-6]

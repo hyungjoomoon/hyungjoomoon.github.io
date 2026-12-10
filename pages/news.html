@@ -2,10 +2,11 @@
 title: News
 section: news
 permalink: /news/
+description: Publications, awards, and milestones from the Wireless AI Systems Lab at DGIST.
 ---
 <section class="page-intro container">
-  <p class="eyebrow">WAISL · DGIST</p>
+  <p class="eyebrow">NEWS</p>
   <h1>News</h1>
-  <p>Publication announcements, awards, and research appointments.</p>
+  <p>Publications, awards, and milestones.</p>
 </section>
-<section class="container news-archive"><div class="news-archive-list">{% for item in site.data.news %}<article class="news-row"><div class="news-meta"><time>{{ item.date }}</time><span class="news-category">{{ item.category }}</span></div><p>{{ item.text | escape }}</p>{% if item.date == 'Dec. 2025' %}<figure class="news-photo"><img src="{{ '/assets/img/4mt_photo.png' | relative_url }}" alt="Hyung-Joo Moon at the IEEE ComSoc Four-Minute Competition in Taipei" loading="lazy"><figcaption>IEEE ComSoc Four-Minute Competition · Taipei, December 2025</figcaption></figure>{% endif %}</article>{% endfor %}</div><aside class="news-sidebar"><span class="eyebrow">RESEARCH AT WAISL</span><h2>Research areas</h2><p>Read about our work on AI-native wireless, latent communications for edge intelligence, wireless sensing and digital twins, and non-terrestrial networks.</p><a class="text-link" href="{{ '/research/' | relative_url }}">Research overview <span aria-hidden="true">↗</span></a></aside></section>
+<section class="container news-archive"><div class="news-archive-list">{% for item in site.data.news %}<article class="news-row"><div class="news-meta"><time>{{ item.date }}</time><span class="news-category">{{ item.category }}</span></div><p>{{ item.text | escape }}</p>{% if item.date == 'Dec. 2025' %}<figure class="news-photo"><img src="{{ '/assets/img/4mt_photo.png' | relative_url }}" width="1522" height="1026" alt="Hyung-Joo Moon holding the award certificate at the IEEE ComSoc Four-Minute Competition in Taipei" loading="lazy"><figcaption>IEEE ComSoc Four-Minute Competition, Taipei, December 2025</figcaption></figure>{% endif %}</article>{% endfor %}</div><aside class="news-sidebar"><span class="eyebrow">RESEARCH AT WAISL</span><h2>What we work on</h2><p>AI for wireless networks, wireless foundation models, and communication between agents.</p><a class="text-link" href="{{ '/research/' | relative_url }}">Research overview <span aria-hidden="true">→</span></a></aside></section>

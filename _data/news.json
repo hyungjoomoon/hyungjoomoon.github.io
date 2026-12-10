@@ -1,57 +1,67 @@
 [
   {
+    "date": "Dec. 2026",
+    "text": "“Channel2World: A Wireless Foundation Model for RF Environment Representation” was accepted for publication in the IEEE Journal of Selected Topics in Signal Processing (JSTSP).",
+    "category": "Publication"
+  },
+  {
+    "date": "Oct. 2026",
+    "text": "Hyung-Joo Moon joined DGIST EECS as an assistant professor.",
+    "category": "Appointment"
+  },
+  {
     "date": "Jan. 2026",
-    "text": "“AI-Based Beam Management for FR3 FDD MIMO via Online Channel Synthesis” has been accepted to IEEE JSAC.",
+    "text": "“AI-Based Beam Management for FR3 FDD MIMO via Online Channel Synthesis” was accepted for publication in the IEEE Journal on Selected Areas in Communications (JSAC).",
     "category": "Publication"
   },
   {
     "date": "Dec. 2025",
-    "text": "Hyung-Joo Moon won first place in the IEEE ComSoc Four-Minute Competition (1st out of 55).",
+    "text": "Hyung-Joo Moon won first place in the IEEE ComSoc Four-Minute Competition, ranking first of 55.",
     "category": "Award"
   },
   {
     "date": "Sep. 2025",
-    "text": "“MAP-X: Massive Field Data Processing for Real-Time Wide-Area Mapping Using High-Altitude Platforms with MIMO” has been accepted to IEEE TWC.",
+    "text": "“MAP-X: Massive Field Data Processing for Real-Time Wide-Area Mapping Using High-Altitude Platforms with MIMO” was accepted for publication in IEEE Transactions on Wireless Communications (TWC).",
     "category": "Publication"
   },
   {
     "date": "Aug. 2025",
-    "text": "“AI-Enhanced Wide-Area Data Imaging via Massive Non-Orthogonal Direct Device-to-HAPS Transmission” has been accepted to IEEE COMMAG.",
+    "text": "“AI-Enhanced Wide-Area Data Imaging via Massive Non-Orthogonal Direct Device-to-HAPS Transmission” was accepted for publication in IEEE Communications Magazine.",
     "category": "Publication"
   },
   {
     "date": "Feb. 2025",
-    "text": "“A Generalized Pointing Error Model for FSO Links with Fixed-Wing UAVs for 6G: Analysis and Trajectory Optimization” has been accepted to IEEE TWC.",
+    "text": "“A Generalized Pointing Error Model for FSO Links with Fixed-Wing UAVs for 6G: Analysis and Trajectory Optimization” was accepted for publication in IEEE Transactions on Wireless Communications (TWC).",
     "category": "Publication"
   },
   {
     "date": "Aug. 2024",
-    "text": "“Cooperative Ground-Satellite Scheduling and Power Allocation for Urban Air Mobility Networks” has been accepted to IEEE JSAC.",
+    "text": "“Cooperative Ground-Satellite Scheduling and Power Allocation for Urban Air Mobility Networks” was accepted for publication in the IEEE Journal on Selected Areas in Communications (JSAC).",
     "category": "Publication"
   },
   {
     "date": "Jul. 2024",
-    "text": "Hyung-Joo Moon began a visiting research appointment at UC San Diego.",
-    "category": "Members"
+    "text": "Hyung-Joo Moon joined UC San Diego as a visiting researcher.",
+    "category": "Appointment"
   },
   {
     "date": "Feb. 2024",
-    "text": "Hyung-Joo Moon won the Bronze Prize at the Samsung Humantech Paper Award.",
+    "text": "Hyung-Joo Moon received the Bronze Prize in the Samsung Humantech Paper Award.",
     "category": "Award"
   },
   {
     "date": "Nov. 2023",
-    "text": "“Pointing-and-Acquisition for Optical Wireless in 6G: From Algorithms to Performance Evaluation” has been accepted to IEEE COMMAG.",
+    "text": "“Pointing-and-Acquisition for Optical Wireless in 6G: From Algorithms to Performance Evaluation” was accepted for publication in IEEE Communications Magazine.",
     "category": "Publication"
   },
   {
     "date": "Feb. 2023",
-    "text": "“Performance Analysis of Passive Retro-Reflector Based Tracking in Free-Space Optical Communications With Pointing Errors” has been accepted to IEEE TVT.",
+    "text": "“Performance Analysis of Passive Retro-Reflector Based Tracking in Free-Space Optical Communications with Pointing Errors” was accepted for publication in IEEE Transactions on Vehicular Technology (TVT).",
     "category": "Publication"
   },
   {
     "date": "Oct. 2021",
-    "text": "“RF Lens Antenna Array-based One-Shot Coarse Pointing for Hybrid RF/FSO Communications” has been accepted to IEEE WCL.",
+    "text": "“RF Lens Antenna Array-Based One-Shot Coarse Pointing for Hybrid RF/FSO Communications” was accepted for publication in IEEE Wireless Communications Letters (WCL).",
     "category": "Publication"
   }
 ]
