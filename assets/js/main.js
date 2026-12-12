@@ -25,7 +25,7 @@
     if (!event.target.closest('.site-header')) closeMenu();
   });
   menu?.addEventListener('click', (event) => { if (event.target.closest('a')) closeMenu(); });
-  matchMedia('(min-width: 721px)').addEventListener('change', closeMenu);
+  matchMedia('(min-width: 841px)').addEventListener('change', closeMenu);
 
   // Keep unfinished manuscripts in the current DGIST calendar year, even without a rebuild.
   const currentYear = new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Asia/Seoul' }).format(new Date());

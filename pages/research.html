@@ -5,9 +5,9 @@ permalink: /research/
 description: Research at WAISL, DGIST. AI for wireless networks, wireless foundation models, and communication between agents.
 ---
 <section class="page-intro container">
-  <p class="eyebrow">RESEARCH</p>
   <h1>Research</h1>
-  <p>We study how wireless communication systems should change in the AI era. Our work is organized into three areas.</p>
+  <p>AI is now used to design and operate wireless networks. At the same time, the users of these networks are no longer only people, but also AI agents. We are interested in both directions: using AI to build better wireless systems, and building wireless systems that serve AI well.</p>
+  <p>Our current work focuses on AI-driven 6G mobile networks and physical-layer communications by and for agents.</p>
   <nav class="area-nav" aria-label="Research areas">
     {% for area in site.data.research %}<a href="#{{ area.id }}"><span class="mono">{{ area.number }}</span>{{ area.title }}</a>{% endfor %}
   </nav>
@@ -40,19 +40,6 @@ description: Research at WAISL, DGIST. AI for wireless networks, wireless founda
   </section>
   {% endfor %}
 </div>
-<section class="container earlier-work" id="earlier-work" aria-labelledby="earlier-work-title">
-  <div>
-    <span class="eyebrow">EARLIER WORK</span>
-    <h2 id="earlier-work-title">Non-terrestrial networks</h2>
-  </div>
-  <div>
-    <p>Before the lab started, much of our work was on satellite, UAV, and high-altitude platform communications, including resource allocation for urban air mobility, wide-area field-data mapping, and free-space optical links. This experience continues to inform how we think about practical wireless systems.</p>
-    {% assign earlier = '2025eatwc,202501jsac,2025twc' | split: ',' %}
-    {% for id in earlier %}{% assign pub = site.data.publications | where: 'id', id | first %}{% if pub %}
-    <div class="related-work"><a href="{{ pub.paper_url | escape }}" target="_blank" rel="noopener noreferrer">{{ pub.title }} <span aria-hidden="true">↗</span><span class="related-status">{{ pub.venue_short | default: pub.venue }}, {{ pub.year }}</span></a></div>
-    {% endif %}{% endfor %}
-  </div>
-</section>
 <section class="approach-band">
   <div class="container approach-inner">
     <div><p class="eyebrow">APPROACH</p><h2>From theory to prototype</h2></div>
