@@ -1,4 +1,4 @@
-<header class="site-header">
+<header class="site-header" lang="en">
   <div class="container header-inner">
     {% include brand.html %}
     <button class="menu-toggle" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false"><span></span><span></span></button>
@@ -9,7 +9,7 @@
       <a href="{{ '/members/' | relative_url }}" {% if page.section == 'members' %}aria-current="page"{% endif %}>Members</a>
       <a href="{{ '/publications/' | relative_url }}" {% if page.section == 'publications' %}aria-current="page"{% endif %}>Publications</a>
       <a href="{{ '/news/' | relative_url }}" {% if page.section == 'news' %}aria-current="page"{% endif %}>News</a>
-      <a class="nav-join" href="{{ '/join/' | relative_url }}" {% if page.section == 'join' %}aria-current="page"{% endif %}>Join us <span aria-hidden="true">→</span></a>
+      <a class="nav-join" href="{% if page.section == 'join' %}{{ page.url | relative_url }}{% else %}{{ '/join/' | relative_url }}{% endif %}" {% if page.section == 'join' %}aria-current="page"{% endif %}>Join us <span aria-hidden="true">→</span></a>
     </nav>
   </div>
 </header>

@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<div class="container join-page">
+  <section class="page-intro">
+    <div class="join-heading">
+      <h1 lang="en">{{ page.title | escape }}</h1>
+      <nav class="join-language" aria-label="{% if page.lang == 'ko' %}언어 선택{% else %}Language{% endif %}">
+        <a lang="ko" hreflang="ko" href="{{ '/join/' | relative_url }}"{% if page.lang == 'ko' %} aria-current="page"{% endif %}>한국어</a>
+        <a lang="en" hreflang="en" href="{{ '/join/en/' | relative_url }}"{% if page.lang == 'en' %} aria-current="page"{% endif %}>English</a>
+      </nav>
+    </div>
+    <p>{{ page.intro | escape }}</p>
+  </section>
+  <section class="join-overview">
+    <h2>{{ page.overview_title | escape }}</h2>
+    <p>{{ page.overview | escape }}</p>
+    <section class="contact-card" aria-labelledby="contact-heading">
+      <h3 id="contact-heading">{{ page.contact_intro | escape }}</h3>
+      <ul class="contact-checklist">
+        {% for item in page.checklist %}<li>{{ item | escape }}</li>{% endfor %}
+      </ul>
+      <a class="button button-primary" href="mailto:{{ site.email }}?subject={{ page.email_subject | url_encode | replace: '+', '%20' }}">{{ page.email_label | escape }} <span aria-hidden="true">↗</span></a>
+    </section>
+  </section>
+</div>
